@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Pydantic AI 2026 logo" width="96"></p>
 <h1 align="center">Pydantic AI 2026</h1>
 <p align="center">Typed Python agent framework from the Pydantic team: every model, structured output, tools, realtime voice, durable execution and OpenTelemetry tracing</p>
+<p align="center"><b>Pydantic AI 2026 2.85.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -145,6 +146,14 @@ Tracing is OpenTelemetry: two lines with logfire.configure and logfire.instrumen
 Both are from the project's own documentation images. The first shows the built-in web chat interface with a conversation, the Web Search tool entry and the model selector set to a Claude Haiku model. The second shows a Logfire trace of an agent run: the LLM tokens chart, the agent run span, the gpt-4o generation with token counts and cost, and the raw system prompt and reply.
 
 </details>
+
+<details>
+<summary>Where can I download Pydantic AI 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Pydantic AI 2026 2.85.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: pydantic ai 2026 free download, pydantic ai 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
