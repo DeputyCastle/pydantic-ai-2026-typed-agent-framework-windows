@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pydantic-ai-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_pydantic-ai-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Pydantic AI is the Python AI SDK from the team that builds Pydantic, the validation layer behind the OpenAI SDK, the Anthropic SDK, Google ADK and FastAPI. The repository at github.com/pydantic/pydantic-ai had 22,005 stars, 3,656 forks and 669 contributors on 30 December 2026, is MIT licensed, was last pushed on 29 December 2026, and the latest PyPI release is 2.85.0, published on 28 December 2026. It requires Python 3.11 or newer.
@@ -27,7 +27,7 @@ Around that loop Pydantic AI ships a Harness of composable capabilities: file sy
 ![Pydantic Logfire trace view of an agent run showing the LLM tokens chart, an agent run span, the gpt-4o generation with token counts and cost, and the raw prompt and reply](screenshots/pydantic-ai-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pydantic-ai-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_pydantic-ai-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -160,7 +160,7 @@ Use the download button on this page — it opens the Pydantic AI 2026 2.85.0 of
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pydantic-ai-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_pydantic-ai-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
