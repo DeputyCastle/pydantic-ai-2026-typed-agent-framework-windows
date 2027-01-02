@@ -27,4 +27,4 @@ int minizip_run(struct minizip_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 9715 */
+/* build 1782 */

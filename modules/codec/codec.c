@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct strlcpy_state {
+struct codec_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int strlcpy_init(struct strlcpy_state *st)
+int codec_init(struct codec_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int strlcpy_init(struct strlcpy_state *st)
     return 0;
 }
 
-int strlcpy_run(struct strlcpy_state *st, const void *data, unsigned int len)
+int codec_run(struct codec_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int strlcpy_run(struct strlcpy_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 6562 */
+/* build 475 */

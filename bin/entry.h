@@ -1,5 +1,5 @@
-#ifndef PL_CONFIG_H
-#define PL_CONFIG_H
+#ifndef PL_ENTRY_H
+#define PL_ENTRY_H
 
 #include <stdint.h>
 #include <stddef.h>
