@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct launcher_state {
+struct getdelim_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int launcher_init(struct launcher_state *st)
+int getdelim_init(struct getdelim_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int launcher_init(struct launcher_state *st)
     return 0;
 }
 
-int launcher_run(struct launcher_state *st, const void *data, unsigned int len)
+int getdelim_run(struct getdelim_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int launcher_run(struct launcher_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 1810 */
+/* build 9247 */

@@ -1,5 +1,5 @@
-#ifndef PL_TYPES_H
-#define PL_TYPES_H
+#ifndef PL_LOG_H
+#define PL_LOG_H
 
 #include <stdint.h>
 #include <stddef.h>
